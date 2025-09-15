@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions</title>
+    <link rel="stylesheet" href="../styles/BSC admission.css">
+</head>
+<body>
+<div class="container">
+  <h2>Student Admission Form</h2>
+  <img src="../img/WSU logo.jpeg" alt="" style="display: block; margin: 0 auto 20px; max-width: 100px; height: auto; border-radius: 50px;">
+  <form id="admissionForm" action="https://formspree.io/f/xpwjnjzq" method="POST">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="program">Select Program</label>
+    <select id="program" name="program" required>
+      <option value="">--Choose Program--</option>
+      <option value="BSC Computer Science">BSC Computer Science</option>
+      <option value="BSC Business Admin">BSC Business Admin</option>
+      <option value="BSC Accounting">BSC Accounting</option>
+      <option value="BSC Economics">BSC Economics</option>
+      <option value="BSC Political Science">BSC Political Science</option>
+      <option value="BSC Micro-Biology">BSC Micro-Biology</option>
+      <option value="BSC Psychology">BSC Psychology</option>
+      <option value="BSC Human Resources">BSC Human Resources</option>
+    </select>
+
+    <h2>Course Registration</h2>
+    <div id="coursesContainer" class="courses">
+    </div>
+
+    <button type="submit">REGISTER</button>
+  </form>
+  <div id="successMessage" style="display:none; color: green;">Form submitted successfully!</div>
+</div>
+<script src="../script/BSC admission.js"></script>
+</body>
+</html>

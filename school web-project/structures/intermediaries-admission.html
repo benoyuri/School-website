@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/intermediaries-admission.css">
+</head>
+<body>
+  <img src="../img/WSU logo.jpeg" alt="" style="display: block; margin: 0 auto 20px; max-width: 100px; height: auto; border-radius: 50px;">
+
+  <form  id="intermediaries-admission-form"action="https://formspree.io/f/mandzqnl" method="POST">
+    
+     <h2>Diploma Registration Form</h2>
+
+  <!-- Replace with your Formspree endpoint -->
+  <form id="regForm" action="https://formspree.io/f/your_form_id" method="POST">
+    
+    <label for="fullname">Full Name</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="diploma">Select Diploma</label>
+    <select id="diploma" name="diploma" required>
+      <option value="">-- Choose a Diploma --</option>
+      <option value="Computer Science">Computer Science</option>
+      <option value="Business Studies">Business Studies</option>
+      <option value="Mass Communication">Mass Communication</option>
+      <option value="Political Science & Admin">Political Science & Admin</option>
+      <option value="Accounting & Finance">Accounting & Finance</option>
+      <option value="Science Lab Technology">Science Lab Technology</option>
+      <option value="Economics & Statistics">Economics & Statistics</option>
+      <option value="Psychology & Sociology">Psychology & Sociology</option>
+    </select>
+
+    <div id="courses" class="courses" style="display: none;">
+      <strong>Select Courses:</strong>
+      <div id="courseList"></div>
+      <!-- Hidden field for sending selected courses -->
+      <input type="hidden" id="selectedCourses" name="courses">
+    </div>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <div id="thankyou">
+     Thank you for registering! We have received your details.
+  </div>
+
+
+  <script src="../script/intermediaries-admission.js"></script>
+</body>
+</html>
